@@ -5,7 +5,7 @@ A definir após o sorteio.
 
 ## Integrantes
 - Marcello Vieira (`@marcello-vieirah`)
-- Nome do Integrante 2 (`@Matzeuuu`)
+- Mateus Americo  (`@Matzeuuu`)
 - Nome do Integrante 3 (`@usuario3`)
 - Nome do Integrante 4 (`@usuario4`)
 
