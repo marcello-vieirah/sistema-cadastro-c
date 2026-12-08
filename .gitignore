@@ -1,2 +1,10 @@
 build/
 sistema
+*.exe
+*.o
+.vscode/
+
+*.swp
+*.swo
+*.swn
+*~
