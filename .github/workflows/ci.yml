@@ -1,0 +1,17 @@
+name: Build C
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar com make
+        run: make CFLAGS="-std=c11 -Wall -Wextra -Werror -Iinclude"
+      - name: Limpar build
+        run: make clean
