@@ -7,7 +7,7 @@ A definir após o sorteio.
 - Marcello Vieira (`@marcello-vieirah`)
 - Mateus Americo  (`@Matzeuuu`)
 - Luis Davi Paiva Lobato (`@davilobato26`)
-- Nome do Integrante 4 (`@usuario4`)
+- Daniel Alves Diniz Pereira (`@PaladinDani`)
 
 ## Como compilar e executar
 - Compilar: `make`
